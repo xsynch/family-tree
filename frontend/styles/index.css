@@ -98,7 +98,7 @@ body {
     justify-content: center;
     align-items: center;
     pointer-events: none;
-    opacity: 1;
+    opacity: 0;
     transition: 250ms opacity ease-in;
     /* &-visible{
         opacity: 1;
