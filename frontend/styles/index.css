@@ -100,8 +100,8 @@ body {
     pointer-events: none;
     opacity: 0;
     transition: 250ms opacity ease-in;
-    /* &-visible{
+    &-visible{
         opacity: 1;
         pointer-events: auto;
-    } */
+    }
 }
