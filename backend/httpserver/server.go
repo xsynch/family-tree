@@ -19,7 +19,12 @@ func getHello(w http.ResponseWriter, r *http.Request) {
 }
 
 func main() {
-	err := http.ListenAndServe(":4040",nil)
+	mux := http.NewServeMux()
+	mux.HandleFunc("GET /members/", func(w http.ResponseWriter, r *http.Request) {
+		fmt.Println(w,"returning members\n")
+	})
+
+	err := http.ListenAndServe(":4040",mux)
 	if errors.Is(err, http.ErrServerClosed){
 		fmt.Printf("server closed\n")
 	} else if err != nil {
